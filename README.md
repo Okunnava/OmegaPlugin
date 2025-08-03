@@ -1,0 +1,2 @@
+# OmegaPlugin
+Плагин для Lampa
